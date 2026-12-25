@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Student Management System</h1>
+
+    <div class="container">
+
+        <h2> Add Student</h2>
+
+        <form id="Student-form">
+
+            <div id ="name-div">
+
+                <label for="StudentName">Student Name</label>
+                <input id="StudentName" type="text" placeholder="Enter your name" required>
+               
+            </div>
+
+              <div id ="email-div">
+
+                <label for="StudentEmail">Student Email</label>
+                <input id="StudentEmail" type="email" placeholder="Enter your Email" required>
+               
+            </div>
+
+           <button type="submit">Add Student</button>
+
+        </form>
+
+    </div>
+
+    <div id="Student-list">
+
+        <h2>Student List</h2>
+
+        <h2>Total Count : <span id="total-count">0</span></h2>
+
+        <div id="Students-container">
+
+           <!-- Student details will be added here dynamically -->
+
+        </div>
+    </div>
+</body>
+</html>
